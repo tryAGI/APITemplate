@@ -558,9 +558,9 @@ namespace APITemplate
         /// Example: json
         /// </param>
         /// <param name="expiration">
-        /// - Expiration of the generated PDF in minutes(default to `0`, store permanently)<br/>
-        ///   - Use `0` to store on cdn permanently<br/>
-        ///   - Or use the range between `1` minute and `10080` minutes(7 days) to specify the expiration of the generated PDF<br/>
+        /// - Expiration of the generated file in minutes. If you leave it out, your API key's default expiration applies (set for each key under API Integration in the dashboard): keys of new accounts start at `1440` (24 hours), keys of older accounts at `0`<br/>
+        ///   - Use `0` to store the file permanently on our CDN, with a public link<br/>
+        ///   - Or use the range between `1` minute and `10080` minutes (7 days): the file is stored privately, with a link that expires after that many minutes, and it is deleted about 7 days after the link expires<br/>
         /// Example: 5
         /// </param>
         /// <param name="cloudStorage">
